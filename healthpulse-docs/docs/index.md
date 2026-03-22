@@ -24,10 +24,10 @@ Welcome to the **HealthPulse Portal** DevOps documentation site. This documentat
 
 | Name | Role | Email | GitHub Handle |
 |------|------|-------|---------------|
-| _Team Member 1_ | _DevOps Lead_ | _email@example.com_ | _@handle_ |
-| _Team Member 2_ | _Cloud Engineer_ | _email@example.com_ | _@handle_ |
-| _Team Member 3_ | _CI/CD Engineer_ | _email@example.com_ | _@handle_ |
-| _Team Member 4_ | _SRE / Monitoring_ | _email@example.com_ | _@handle_ |
+| Joseph Ilesanmi | _DevOps Lead_ | _email@example.com_ | _@handle_ |
+| Yanick Bello | _Cloud Engineer_ | _email@example.com_ | _@handle_ |
+| Hanson Kwamina | _CI/CD Engineer_ | _email@example.com_ | _@handle_ |
+| Ebele Nwosu | _SRE / Monitoring_ | _email@example.com_ | _@handle_ |
 
 ---
 
