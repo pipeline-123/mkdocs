@@ -24,7 +24,7 @@ Welcome to the **HealthPulse Portal** DevOps documentation site. This documentat
 
 | Name | Role | Email | GitHub Handle |
 |------|------|-------|---------------|
-| Joseph Ilesanmi | _DevOps Lead_ | _email@example.com_ | _@handle_ |
+| Joseph Ilesanmi | _DevOps Lead_ | obasjoe@yahoo.com | jilesanmi09 |
 | Yanick Bello | _Cloud Engineer_ | _email@example.com_ | _@handle_ |
 | Hanson Kwamina | _CI/CD Engineer_ | _email@example.com_ | _@handle_ |
 | Ebele Nwosu | _SRE / Monitoring_ | _email@example.com_ | _@handle_ |
